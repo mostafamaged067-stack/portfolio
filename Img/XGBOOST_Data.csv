@@ -1,0 +1,2 @@
+Sales ID;Customer Name ;Prouduct;Sales Date;Sales Amount (USD);Cost Price(UDS);Sales Channel;Country;Region;Sales Rep;Marketing Campaign;Lead Source;Conversion Rate(%);Seesions;Views;Follow-ups;Closed Deal?;Customer Feadback;Cistomer Plan;Customer Rating
+Fact;Dimensions;Dimensions;;Fact;Fact;Dimensions;Dimensions;Dimensions;Dimensions;Dimensions;Dimensions;Fact;Fact;Fact;Fact;Fact;Dimensions;Dimensions;Fact
